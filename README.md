@@ -6,9 +6,9 @@ gatherly is an event management system where creators can create update and dele
 
 ## Live Application
 
-- **Frontend:** Deployed frontend
-- **Backend API:** Deployed Backend
-- **Backend Repository:** Backend Github Repository
+- **Frontend:** https://gatherly-bh.netlify.app/
+- **Backend API:** https://project-3-backend-d5h0.onrender.com/
+- **Backend Repository:** https://github.com/KhadijaAlsatrawi/project_3_backend
 
 ## Screenshots
 
