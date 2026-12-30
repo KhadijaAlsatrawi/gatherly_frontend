@@ -11,6 +11,11 @@ gatherly is an event management system where creators can create update and dele
 - **Backend Repository:** https://github.com/KhadijaAlsatrawi/project_3_backend
 
 ## Screenshots
+![signup](README_media/gatherly_signup.png)
+![my events](README_media/gatherly_my_events(creator).png)
+![event details](README_media/gatherly_event_details(creator).png) 
+![create event](README_media/gatherly_create_event.png) 
+![my invites](README_media/gatherly_my_invites(user).png) 
 
 ## Technologies Used
 - React
